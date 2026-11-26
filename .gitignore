@@ -1,0 +1,17 @@
+# Datasets are not redistributed; see README.md for download instructions.
+data/
+# Generated outputs
+evaluation_results/
+evaluation_results_*/
+paper_assets/
+fig/
+logs/
+*.log
+# Parsed-GPS caches written next to the raw data
+.gps_pings_*.npz
+# Python
+__pycache__/
+*.pyc
+.venv/
+# OS
+.DS_Store
