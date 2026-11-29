@@ -1,15 +1,10 @@
 # Metadata Release with Differential Privacy
 
-Differentially private (DP) systems often return context alongside a noisy answer. When that
-context depends on the protected data (for example, how many contributions were clipped or how
-many entities a group contains), it must itself be privatized, and it consumes privacy budget.
-This repository implements a framework that releases such **data-aware metadata** as separately
-randomized mechanisms sharing one global budget with the primary query, allocates the budget
-across metadata fields, decides with a **benefit gate** whether releasing metadata is worth its
-budget for a given analyst task, and evaluates the decision on held-out data.
+Differentially private (DP) systems often return context alongside a noisy answer. When that context depends on the protected data (for example, how many contributions were clipped or how many entities a group contains), it must itself be privatized, and it consumes privacy budget.
 
-The paper uses the analytic Gaussian mechanism ((ε, δ)-DP; Balle & Wang 2018) throughout. It
-has two workloads:
+This repository implements a framework that releases such **data-aware metadata** as separately randomized mechanisms sharing one global budget with the primary query, allocates the budget across metadata fields, decides with a **benefit gate** whether releasing metadata is worth its budget for a given analyst task, and evaluates the decision on held-out data.
+
+The paper uses the analytic Gaussian mechanism ((ε, δ)-DP; Balle & Wang 2018) throughout. It has two workloads:
 
 - **Mobility**: calibrated on public San Francisco taxi GPS traces, evaluated on Rome taxi GPS
   traces (20 × 20 grid cells).
@@ -82,8 +77,7 @@ python3 -m pip install -r requirements.txt
 
 ## Data
 
-The datasets are **not redistributed** in this repository. Download them from their providers
-and place them as shown below.
+The datasets are **not redistributed** in this repository. Download them from their providers and place them as shown below.
 
 | Role | Dataset | Source |
 |---|---|---|
